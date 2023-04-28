@@ -133,3 +133,5 @@ Restart your pi to make sure everything worked fine, when the code starts, it wi
 
 ## ☕ Step 10
 Try it out :)
+
+### [⏭️ Next Page](https://github.com/hamolicious/OctoPrint-Macropad/wiki/Actions)

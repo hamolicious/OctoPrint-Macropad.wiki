@@ -27,3 +27,6 @@ The optional stuff will make the build cleaner and easier to service but are not
 - Various screwdrivers
 - Soldering iron
 - 3D Printer
+
+
+### [⏭️ Next Page](https://github.com/hamolicious/OctoPrint-Macropad/wiki/Assembly)
